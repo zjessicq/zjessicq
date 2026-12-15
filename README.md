@@ -2,7 +2,7 @@
 # hi, i'm Jessica! ⋆˚｡
 
 - engineering @ university of waterloo
-- data science + ml @ scotiabank
+- data science @ scotiabank
 
 **let's connect:**
 
